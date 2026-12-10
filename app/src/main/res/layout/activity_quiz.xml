@@ -1,0 +1,64 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/progress"
+            android:textColor="#166358"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp"
+            android:text="@string/question"
+            android:textColor="#172B38"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/atlantic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/atlantic" />
+
+        <Button
+            android:id="@+id/indian"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/indian" />
+
+        <Button
+            android:id="@+id/pacific"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/pacific" />
+
+        <Button
+            android:id="@+id/arctic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/arctic" />
+
+        <TextView
+            android:id="@+id/feedback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite"
+            android:freezesText="true"
+            android:gravity="center"
+            android:minLines="1" />
+    </LinearLayout>
+</ScrollView>

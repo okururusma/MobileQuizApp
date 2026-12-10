@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">Викторина</string>
+    <string name="quiz_title">География мира</string>
+    <string name="description">Проверь, как хорошо ты знаешь нашу планету. Выбери один из четырёх ответов.</string>
+    <string name="start">Начать</string>
+    <string name="progress">Вопрос 1 из 1</string>
+    <string name="question">Какой океан самый большой по площади?</string>
+    <string name="atlantic">Атлантический</string>
+    <string name="indian">Индийский</string>
+    <string name="pacific">Тихий</string>
+    <string name="arctic">Северный Ледовитый</string>
+    <string name="correct">Верно!</string>
+    <string name="incorrect">Попробуй ещё раз</string>
 </resources>

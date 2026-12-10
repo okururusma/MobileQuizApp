@@ -12,3 +12,7 @@ android {
         versionName = "1.0"
     }
 }
+
+dependencies {
+    implementation("androidx.constraintlayout:constraintlayout:2.2.1")
+}
